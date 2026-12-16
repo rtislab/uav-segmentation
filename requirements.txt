@@ -1,0 +1,10 @@
+# Install PyTorch first for your specific OS/accelerator (CPU, CUDA, ROCm, or MPS):
+# https://pytorch.org/get-started/locally/
+# torch==<your-version>
+
+opencv-python   # Swap for opencv-python-headless if you don't use cv2.imshow()
+numpy
+albumentations  # Use albumentationsx if you are on the maintained successor branch
+segmentation-models-pytorch
+torchmetrics
+matplotlib

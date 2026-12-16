@@ -1,0 +1,12 @@
+name: segmentation-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.18
+  - numpy=1.26.4
+  - opencv=4.13.0
+  - matplotlib=3.11.2
+  - albumentations=2.0.8
+  - torchmetrics=1.9.0
+  - pip=26.2.2
