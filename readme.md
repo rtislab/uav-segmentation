@@ -3,7 +3,8 @@
 The segmentation pipeline consists of two scripts:
 - `batch_crst.py`
 - `segmentation_pipeline.py`
-
+  
+Note: One may find this paper helpful: [Plot-Level Semantic Segmentation](https://hdrfs-data.re.nevada.net/apps/files/files/559060?dir=/hdrfs/individual/DDotson/Documents&editing=false&openfile=true) 
 ## Hardware Requirements
 
 These scripts are designed to run on any basic consumer PC:
