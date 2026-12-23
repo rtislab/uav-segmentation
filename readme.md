@@ -57,7 +57,7 @@ This pipeline was developed and tested using **Miniconda** (installing Conda pac
 
 ## Dataset Preparation
 If you want to prepare a dataset for training, you need the following:
-- Folder containing all annotated images (can be downloaded from [here](https://hdrfs-data.re.nevada.net/apps/files/files/556657?dir=/hdrfs/public/redrock/plot-photos/annotated-photos "Go to Nextcloud")
+- Folder containing all annotated images (can be downloaded from [here](https://hdrfs-data.re.nevada.net/apps/files/files/556657?dir=/hdrfs/public/redrock/plot-photos/annotated-photos "Go to Nextcloud"))
   - Note: Annotations are kept separate from images
 - JSON file containing all annotations for that batch
   - Note: These JSON files must be exported from Label Studio
